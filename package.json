@@ -1,0 +1,27 @@
+{
+  "name": "opencode-unslop",
+  "version": "1.0.0",
+  "description": "OpenCode plugin and skill that turns vibecoded, AI-looking UI into a designed interface with its own character",
+  "type": "module",
+  "license": "CC-BY-4.0",
+  "author": "Damir Sokolovsky (https://github.com/heydamir)",
+  "contributors": [
+    "Jinxas0 (https://github.com/Jinxas0)"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jinxas0/unslop.git"
+  },
+  "homepage": "https://github.com/Jinxas0/unslop",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "skills",
+    "commands"
+  ],
+  "scripts": {
+    "test": "node --test"
+  }
+}
